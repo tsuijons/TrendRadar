@@ -141,6 +141,19 @@ rss:
       name: "雅虎财经"
       url: "https://finance.yahoo.com/news/rssindex"
 
+    - id: "HKGoogleTrends"
+      name: "HKtrends"
+      url: "https://trends.google.com/trending/rss?geo=HK]"
+      
+    - id: "HKGoogleTrends"
+      name: "UStrends"
+      url: "https://trends.google.com/trending/rss?geo=US"
+
+    - id: "Reddit"
+      name: "Reddit"
+      url: "https://www.reddit.com/r/popular/.rss"
+
+      
     # 自定义源示例
     # - id: "custom-feed"
     #   name: "自定义源"
